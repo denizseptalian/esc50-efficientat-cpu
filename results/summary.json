@@ -5,16 +5,18 @@
     "epochs": 20,
     "folds": [
       1,
+      2,
       5
     ],
     "acc_per_fold": {
       "1": 0.945,
+      "2": 0.9575,
       "5": 0.92
     },
-    "acc_mean": 0.9325,
-    "acc_std": 0.012499999999999956,
-    "macro_f1": 0.9309542369722145,
-    "train_minutes_per_fold": 9.200172660748164,
+    "acc_mean": 0.9408333333333333,
+    "acc_std": 0.015590239111558074,
+    "macro_f1": 0.9402376205999219,
+    "train_minutes_per_fold": 9.095884652932485,
     "cpu_ms_per_clip_1thread": null,
     "cpu_ms_per_clip_4threads": null,
     "top_confusions": [
@@ -29,41 +31,41 @@
         "count": 4
       },
       {
+        "true": "washing_machine",
+        "pred": "vacuum_cleaner",
+        "count": 3
+      },
+      {
+        "true": "water_drops",
+        "pred": "pouring_water",
+        "count": 2
+      },
+      {
         "true": "footsteps",
         "pred": "door_wood_knock",
         "count": 2
-      },
-      {
-        "true": "washing_machine",
-        "pred": "vacuum_cleaner",
-        "count": 2
-      },
-      {
-        "true": "siren",
-        "pred": "train",
-        "count": 1
       }
     ],
     "hardest_classes": [
       {
         "cls": "wind",
-        "acc": 0.5625
+        "acc": 0.7083333333333334
       },
       {
         "cls": "helicopter",
-        "acc": 0.5625
+        "acc": 0.7083333333333334
       },
       {
         "cls": "washing_machine",
-        "acc": 0.6875
+        "acc": 0.75
       },
       {
         "cls": "pig",
-        "acc": 0.6875
+        "acc": 0.7916666666666666
       },
       {
-        "cls": "footsteps",
-        "acc": 0.8125
+        "cls": "water_drops",
+        "acc": 0.7916666666666666
       }
     ]
   },
@@ -73,22 +75,34 @@
     "epochs": 20,
     "folds": [
       1,
+      2,
       5
     ],
     "acc_per_fold": {
       "1": 0.955,
+      "2": 0.9875,
       "5": 0.955
     },
-    "acc_mean": 0.955,
-    "acc_std": 0.0,
-    "macro_f1": 0.9536648051778098,
-    "train_minutes_per_fold": 18.5059213578701,
+    "acc_mean": 0.9658333333333333,
+    "acc_std": 0.015320646925708569,
+    "macro_f1": 0.9652726186350975,
+    "train_minutes_per_fold": 18.02225698894925,
     "cpu_ms_per_clip_1thread": null,
     "cpu_ms_per_clip_4threads": null,
     "top_confusions": [
       {
         "true": "washing_machine",
         "pred": "vacuum_cleaner",
+        "count": 2
+      },
+      {
+        "true": "washing_machine",
+        "pred": "engine",
+        "count": 2
+      },
+      {
+        "true": "pig",
+        "pred": "rooster",
         "count": 2
       },
       {
@@ -100,37 +114,27 @@
         "true": "helicopter",
         "pred": "washing_machine",
         "count": 2
-      },
-      {
-        "true": "pig",
-        "pred": "rooster",
-        "count": 2
-      },
-      {
-        "true": "washing_machine",
-        "pred": "engine",
-        "count": 2
       }
     ],
     "hardest_classes": [
       {
         "cls": "washing_machine",
-        "acc": 0.5625
+        "acc": 0.7083333333333334
       },
       {
         "cls": "helicopter",
-        "acc": 0.6875
+        "acc": 0.7916666666666666
       },
       {
         "cls": "airplane",
-        "acc": 0.75
+        "acc": 0.8333333333333334
+      },
+      {
+        "cls": "crackling_fire",
+        "acc": 0.875
       },
       {
         "cls": "wind",
-        "acc": 0.8125
-      },
-      {
-        "cls": "footsteps",
         "acc": 0.875
       }
     ]
@@ -141,16 +145,18 @@
     "epochs": 40,
     "folds": [
       1,
+      2,
       5
     ],
     "acc_per_fold": {
       "1": 0.8,
+      "2": 0.825,
       "5": 0.825
     },
-    "acc_mean": 0.8125,
-    "acc_std": 0.012499999999999956,
-    "macro_f1": 0.8081627209003343,
-    "train_minutes_per_fold": 29.28162969350815,
+    "acc_mean": 0.8166666666666668,
+    "acc_std": 0.01178511301977575,
+    "macro_f1": 0.8146708022110006,
+    "train_minutes_per_fold": 29.502472428480786,
     "cpu_ms_per_clip_1thread": null,
     "cpu_ms_per_clip_4threads": null,
     "top_confusions": [
@@ -160,46 +166,46 @@
         "count": 7
       },
       {
+        "true": "water_drops",
+        "pred": "clock_tick",
+        "count": 5
+      },
+      {
+        "true": "coughing",
+        "pred": "laughing",
+        "count": 3
+      },
+      {
+        "true": "engine",
+        "pred": "airplane",
+        "count": 3
+      },
+      {
         "true": "helicopter",
         "pred": "engine",
-        "count": 3
-      },
-      {
-        "true": "airplane",
-        "pred": "thunderstorm",
-        "count": 3
-      },
-      {
-        "true": "frog",
-        "pred": "crow",
-        "count": 3
-      },
-      {
-        "true": "wind",
-        "pred": "sea_waves",
         "count": 3
       }
     ],
     "hardest_classes": [
       {
         "cls": "airplane",
-        "acc": 0.25
+        "acc": 0.3333333333333333
       },
       {
-        "cls": "wind",
-        "acc": 0.4375
-      },
-      {
-        "cls": "washing_machine",
-        "acc": 0.5
-      },
-      {
-        "cls": "helicopter",
+        "cls": "engine",
         "acc": 0.5
       },
       {
         "cls": "fireworks",
-        "acc": 0.5
+        "acc": 0.5833333333333334
+      },
+      {
+        "cls": "helicopter",
+        "acc": 0.5833333333333334
+      },
+      {
+        "cls": "wind",
+        "acc": 0.625
       }
     ]
   }
