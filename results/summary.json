@@ -1,0 +1,200 @@
+{
+  "mn04": {
+    "name": "EfficientAT mn04 (pretrained)",
+    "params": 738898,
+    "epochs": 20,
+    "folds": [
+      5
+    ],
+    "acc_per_fold": {
+      "5": 0.92
+    },
+    "acc_mean": 0.92,
+    "acc_std": 0.0,
+    "macro_f1": 0.9172222260024118,
+    "train_minutes_per_fold": 8.70128944714864,
+    "cpu_ms_per_clip_1thread": null,
+    "cpu_ms_per_clip_4threads": null,
+    "top_confusions": [
+      {
+        "true": "helicopter",
+        "pred": "washing_machine",
+        "count": 2
+      },
+      {
+        "true": "pig",
+        "pred": "snoring",
+        "count": 1
+      },
+      {
+        "true": "thunderstorm",
+        "pred": "wind",
+        "count": 1
+      },
+      {
+        "true": "crackling_fire",
+        "pred": "rain",
+        "count": 1
+      },
+      {
+        "true": "pig",
+        "pred": "cow",
+        "count": 1
+      }
+    ],
+    "hardest_classes": [
+      {
+        "cls": "pig",
+        "acc": 0.375
+      },
+      {
+        "cls": "water_drops",
+        "acc": 0.625
+      },
+      {
+        "cls": "helicopter",
+        "acc": 0.625
+      },
+      {
+        "cls": "crackling_fire",
+        "acc": 0.75
+      },
+      {
+        "cls": "breathing",
+        "acc": 0.75
+      }
+    ]
+  },
+  "mn10": {
+    "name": "EfficientAT mn10 (pretrained)",
+    "params": 4265794,
+    "epochs": 20,
+    "folds": [
+      5
+    ],
+    "acc_per_fold": {
+      "5": 0.955
+    },
+    "acc_mean": 0.955,
+    "acc_std": 0.0,
+    "macro_f1": 0.9537787114845939,
+    "train_minutes_per_fold": 16.573917837937675,
+    "cpu_ms_per_clip_1thread": null,
+    "cpu_ms_per_clip_4threads": null,
+    "top_confusions": [
+      {
+        "true": "airplane",
+        "pred": "wind",
+        "count": 2
+      },
+      {
+        "true": "pig",
+        "pred": "rooster",
+        "count": 2
+      },
+      {
+        "true": "can_opening",
+        "pred": "mouse_click",
+        "count": 1
+      },
+      {
+        "true": "mouse_click",
+        "pred": "keyboard_typing",
+        "count": 1
+      },
+      {
+        "true": "airplane",
+        "pred": "thunderstorm",
+        "count": 1
+      }
+    ],
+    "hardest_classes": [
+      {
+        "cls": "helicopter",
+        "acc": 0.625
+      },
+      {
+        "cls": "airplane",
+        "acc": 0.625
+      },
+      {
+        "cls": "pig",
+        "acc": 0.75
+      },
+      {
+        "cls": "crackling_fire",
+        "acc": 0.75
+      },
+      {
+        "cls": "mouse_click",
+        "acc": 0.875
+      }
+    ]
+  },
+  "cnn": {
+    "name": "CNN kecil (dari nol)",
+    "params": 717178,
+    "epochs": 40,
+    "folds": [
+      5
+    ],
+    "acc_per_fold": {
+      "5": 0.825
+    },
+    "acc_mean": 0.825,
+    "acc_std": 0.0,
+    "macro_f1": 0.8173203623002385,
+    "train_minutes_per_fold": 30.148523243268333,
+    "cpu_ms_per_clip_1thread": null,
+    "cpu_ms_per_clip_4threads": null,
+    "top_confusions": [
+      {
+        "true": "airplane",
+        "pred": "thunderstorm",
+        "count": 3
+      },
+      {
+        "true": "fireworks",
+        "pred": "crackling_fire",
+        "count": 2
+      },
+      {
+        "true": "cat",
+        "pred": "rooster",
+        "count": 2
+      },
+      {
+        "true": "helicopter",
+        "pred": "washing_machine",
+        "count": 2
+      },
+      {
+        "true": "keyboard_typing",
+        "pred": "can_opening",
+        "count": 2
+      }
+    ],
+    "hardest_classes": [
+      {
+        "cls": "airplane",
+        "acc": 0.125
+      },
+      {
+        "cls": "fireworks",
+        "acc": 0.25
+      },
+      {
+        "cls": "pig",
+        "acc": 0.375
+      },
+      {
+        "cls": "helicopter",
+        "acc": 0.5
+      },
+      {
+        "cls": "washing_machine",
+        "acc": 0.5
+      }
+    ]
+  }
+}
